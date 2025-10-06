@@ -1,0 +1,506 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Cairo", sans-serif;
+}
+
+body {
+    background-color: #fdfdfd;
+    color: #222;
+}
+
+/* ===== Header ===== */
+header {
+    background-color: #004aad;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px 50px;
+    flex-direction: row-reverse;
+}
+
+header .logo {
+    display: flex;
+    align-items: center;
+    flex-direction: row-reverse;
+}
+
+header .logo img {
+    width: 60px;
+    margin-left: 15px;
+}
+
+header h1 {
+    font-size: 22px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+    flex-direction: row;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: #ffd700;
+}
+
+/* ===== Hero Section ===== */
+.hero {
+    background-image: url('school.jpg');
+    background-size: cover;
+    background-position: center;
+    height: 90vh;
+    position: relative;
+}
+
+.hero .overlay {
+    background-color: rgba(0, 0, 0, 0.5);
+    color: white;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    font-size: 28px;
+    padding: 20px;
+}
+
+/* ===== About Section ===== */
+.about {
+    text-align: center;
+    padding: 60px 20px;
+    background-color: #f4f7ff;
+}
+
+.about h3 {
+    color: #004aad;
+    font-size: 26px;
+    margin-bottom: 20px;
+}
+
+.about p {
+    max-width: 700px;
+    margin: auto;
+    font-size: 18px;
+    line-height: 1.8;
+    color: #000; 
+}
+
+/* ===== Footer ===== */
+footer {
+    background-color: #002b70;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+footer .footer-link {
+    display: block;
+    margin-top: 10px;
+    color: #ffd700;
+    text-decoration: none;
+}
+
+footer .footer-link:hover {
+    text-decoration: underline;
+}
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@500;700&display=swap');
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Cairo", sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #004aad, #ff0080, #ffd700);
+  background-size: 400% 400%;
+  animation: colorShift 10s ease infinite;
+  color: #fff;
+  overflow-x: hidden;
+}
+
+@keyframes colorShift {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+
+
+header h1 {
+  font-size: 22px;
+  color: #ffd700;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: #ffd700;
+}
+
+.events-container {
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.events-container h2 {
+  font-size: 28px;
+  margin-bottom: 20px;
+  color: #fff;
+  text-shadow: 0 0 10px #ffd700;
+}
+
+.calendar {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 20px;
+  padding: 20px;
+  display: inline-block;
+  margin-bottom: 40px;
+}
+
+.calendar input {
+  padding: 10px;
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+  outline: none;
+  background: #fff;
+  color: #222;
+}
+
+.events-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  max-width: 1000px;
+  margin: auto;
+}
+
+.event-card {
+  background: rgba(255,255,255,0.15);
+  border-radius: 20px;
+  padding: 15px;
+  transition: transform 0.3s, box-shadow 0.3s;
+  cursor: pointer;
+}
+
+.event-card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 15px #ffd700;
+}
+
+.event-card img {
+  width: 100%;
+  border-radius: 15px;
+  margin-bottom: 10px;
+}
+
+.event-card h3 {
+  color: #030303;
+  font-size: 20px;
+  margin-bottom: 5px;
+}
+
+.event-card p {
+  font-size: 15px;
+  color: #f1f1f1;
+}
+
+footer {
+  text-align: center;
+  background: rgba(0,0,0,0.5);
+  padding: 15px;
+  margin-top: 50px;
+}
+
+footer p {
+  color: #000000;
+}
+ 
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Cairo", sans-serif;
+    }
+
+    body {
+      background: linear-gradient(135deg, #004aad, #8d2297, #ffd700);
+      background-size: 300% 300%;
+      animation: bgMove 10s ease infinite;
+      color: #333;
+      overflow-x: hidden;
+    }
+
+    @keyframes bgMove {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 20px;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      color: #ffd700;
+    }
+
+    .grades-section {
+      padding: 50px 5%;
+      text-align: center;
+    }
+
+    .grades-section h2 {
+      font-size: 28px;
+      color: white;
+      margin-bottom: 30px;
+      text-shadow: 0 0 10px #ffd700;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      border-radius: 10px;
+      overflow: hidden;
+      background: rgba(255,255,255,0.95);
+      box-shadow: 0 0 15px rgba(0,0,0,0.2);
+      animation: fadeIn 1s ease;
+      table, th, td {
+        color: rgb(0, 0, 0) !important;
+      }
+    }
+    @import url('https://fonts.googleapis.com/css2?family=Cairo:wght@500;700&display=swap');
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Cairo", sans-serif;
+    }
+
+    @keyframes fadeIn {
+      from {opacity: 0; transform: translateY(20px);}
+      to {opacity: 1; transform: translateY(0);}
+    }
+
+    th, td {
+      padding: 14px;
+      text-align: center;
+      border-bottom: 1px solid #ddd;
+    }
+
+    th {
+      background-color: #004aad;
+      color: white;
+      font-size: 18px;
+    }
+
+    tr:nth-child(even) {
+      background-color: #f4f7ff;
+    }
+
+    tr:hover {
+      background-color: #ffe47a;
+      transition: 0.3s;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: rgba(0,0,0,0.6);
+      color: #ffd700;
+      margin-top: 50px;
+    }
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Cairo", sans-serif;
+    }
+
+    body {
+      background: linear-gradient(135deg, #004aad, #8d2297, #ffd700);
+      background-size: 300% 300%;
+      animation: bgShift 10s ease infinite;
+      color: #fff;
+      overflow-x: hidden;
+    }
+
+    @keyframes bgShift {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+    .rules-container {
+      padding: 50px 10%;
+      text-align: center;
+    }
+
+    .rules-container h2 {
+      font-size: 28px;
+      margin-bottom: 30px;
+      text-shadow: 0 0 10px #ffd700;
+    }
+
+    .rule-box {
+      background: rgba(255, 255, 255, 0.15);
+      border-radius: 20px;
+      padding: 20px;
+      margin-bottom: 20px;
+      box-shadow: 0 0 15px rgba(0,0,0,0.2);
+      transition: transform 0.3s;
+    }
+
+    .rule-box:hover {
+      transform: scale(1.03);
+    }
+
+    .rule-box i {
+      color: #ffd700;
+      font-size: 30px;
+      margin-bottom: 10px;
+    }
+
+    .rule-box h3 {
+      font-size: 20px;
+      margin-bottom: 10px;
+      color: #fff;
+    }
+
+    .rule-box p {
+      font-size: 16px;
+      color: #f1f1f1;
+    }
+
+    .sound-btn {
+      background: #ffd700;
+      color: #222;
+      border: none;
+      border-radius: 50%;
+      width: 50px;
+      height: 50px;
+      font-size: 22px;
+      cursor: pointer;
+      transition: 0.3s;
+      box-shadow: 0 0 15px rgba(0,0,0,0.3);
+    }
+
+    .sound-btn:hover {
+      background: #fff;
+      transform: scale(1.1);
+    }
+
+
+
+    
+    @media (max-width: 768px) {
+      .rules-container {
+        padding: 30px 5%;
+      }
+      .rule-box h3 {
+        font-size: 18px;
+      }
+      .rule-box p {
+        font-size: 14px;
+      }
+    }
+    .books-section {
+      padding: 40px 20px;
+      max-width: 800px;
+      margin: auto;
+    }
+
+    .filters {
+      display: flex;
+      gap: 15px;
+      flex-wrap: wrap;
+      justify-content: center;
+      margin-bottom: 30px;
+    }
+
+    .filters select {
+      padding: 10px;
+      font-size: 16px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      outline: none;
+    }
+
+    .book-list {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 20px;
+    }
+
+    .book-item {
+      background-color: white;
+      border-radius: 10px;
+      padding: 20px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .book-item h3 {
+      font-size: 18px;
+      color: #004aad;
+    }
+
+    .book-item p {
+      font-size: 14px;
+      color: #555;
+    }
+
+    .book-item a {
+      align-self: flex-start;
+      text-decoration: none;
+      color: white;
+      background-color: #004aad;
+      padding: 10px 15px;
+      border-radius: 6px;
+      transition: background-color 0.3s;
+    }
+
+    .book-item a:hover {
+      background-color: #003580;
+    }
+    @media (max-width: 600px) {
+      .filters {
+        flex-direction: column;
+      }
+    }
